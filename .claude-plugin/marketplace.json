@@ -1,0 +1,23 @@
+{
+  "name": "javier-dev",
+  "owner": {
+    "name": "Javier Teillier",
+    "email": "censei@gmail.com"
+  },
+  "description": "Personal Claude Code skills — Ionic/Angular/Capacitor and more.",
+  "plugins": [
+    {
+      "name": "javier-skills",
+      "source": {
+        "source": "github",
+        "repo": "javier-tr/javier-skills"
+      },
+      "description": "Personal dev skills — Ionic/Angular/Capacitor, NestJS, and more.",
+      "author": {
+        "name": "Javier Teillier",
+        "email": "censei@gmail.com"
+      },
+      "keywords": ["ionic", "angular", "capacitor", "nestjs", "nx"]
+    }
+  ]
+}
